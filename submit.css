@@ -1,0 +1,148 @@
+@import url('https://fonts.googleapis.com/css?family=Poppins:300,400,600&display=swap');
+
+:root {
+    --color-white: rgb(255, 255, 255);
+    --color-darkblue: #1b1b32;
+    --color-darkblue-alpha: rgba(104, 65, 199, 0.85);
+    --color-green: #37af65;
+    --color-lightgray: #f8f9fa;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: var(--color-white);
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+}
+
+body::before {
+    content: '';
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    z-index: -1;
+    background: var(--color-darkblue);
+    background-image: linear-gradient(
+            115deg,
+            rgba(255, 99, 71, 0.8),
+            rgba(66, 172, 255, 0.8)
+        ),
+        url('https://www.asiliahealthcare.com/wp-content/uploads/2020/07/4-1.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.card {
+    background: var(--color-darkblue-alpha);
+    padding: 40px 50px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+    text-align: center;
+    max-width: 600px;
+    width: 100%;
+    backdrop-filter: blur(5px);
+}
+
+h1 {
+    font-size: 2.8rem;
+    font-weight: 600;
+    margin-bottom: 20px;
+    color: var(--color-green);
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.message {
+    font-size: 1.4rem;
+    margin-bottom: 20px;
+    font-weight: 400;
+}
+
+.sub-message {
+    font-size: 1.1rem;
+    opacity: 0.9;
+    line-height: 1.6;
+    margin-bottom: 40px;
+}
+
+.actions {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    margin-top: 20px;
+}
+
+/* Light Gray Box for "Take Survey Again" */
+.btn-primary {
+    display: inline-block;
+    padding: 16px 36px;
+    border-radius: 10px;
+    font-size: 1.2rem;
+    font-weight: 600;
+    text-decoration: none;
+    background: var(--color-lightgray);
+    color: #333;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+    transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+    background: #e2e6ea;
+    transform: translateY(-4px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.25);
+    color: #222;
+}
+
+/* Keep Green Style for Admin Button */
+.btn-secondary {
+    display: inline-block;
+    padding: 14px 30px;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    text-decoration: none;
+    background: var(--color-green);
+    color: white;
+    transition: all 0.3s ease;
+    border: none;
+}
+
+.btn-secondary:hover {
+    background: #2d9955;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(55, 175, 101, 0.4);
+}
+
+@media (max-width: 480px) {
+    .card {
+        padding: 30px 25px;
+    }
+    h1 {
+        font-size: 2.3rem;
+    }
+    .message {
+        font-size: 1.2rem;
+    }
+    .btn-primary,
+    .btn-secondary {
+        padding: 14px 24px;
+        font-size: 1.1rem;
+    }
+}
