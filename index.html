@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Health Check Survey Form</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <h1 id="title" class="text-center">Health Check Survey Form</h1>
+      <p id="description" class="description text-center">
+        Empowering Healthier Lives
+      </p>
+    </header>
+
+    <form id="survey-form" action="/submit" method="post">
+      <div class="form-group">
+        <label id="name-label" for="name">Name</label>
+        <input type="text" name="name" id="name" class="form-control" placeholder="Enter your name" required />
+      </div>
+
+      <div class="form-group">
+        <label id="email-label" for="email">Email</label>
+        <input type="email" name="email" id="email" class="form-control" placeholder="Enter your Email" required />
+      </div>
+
+      <div class="form-group">
+        <label id="number-label" for="age">Age</label>
+        <input type="number" name="age" id="age" class="form-control" placeholder="Age" min="1" max="120" />
+      </div>
+
+      <div class="form-group">
+        <p>Gender</p>
+        <select name="gender" class="form-control" required>
+          <option disabled selected value="">Select your gender</option>
+          <option value="Female">Female</option>
+          <option value="Male">Male</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <p>Level of Education</p>
+        <select name="education" class="form-control" required>
+          <option disabled selected value="">Select your level</option>
+          <option value="Doctor">Doctor</option>
+          <option value="Master">Master / Postgraduate Diploma</option>
+          <option value="Bachelor">Bachelor</option>
+          <option value="Associate">Associate / Higher Diploma</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <p>Q1. Do you smoke or use tobacco products?</p>
+        <label><input name="smoke" value="Regularly" type="radio" class="input-radio" /> Regularly</label>
+        <label><input name="smoke" value="Occasionally" type="radio" class="input-radio" /> Occasionally</label>
+        <label><input name="smoke" value="Never" type="radio" class="input-radio" /> Never</label>
+        <label><input name="smoke" value="Quit" type="radio" class="input-radio" /> Quit</label>
+        <label><input name="smoke" value="Other" type="radio" class="input-radio" /> Other</label>
+      </div>
+
+      <div class="form-group">
+        <p>Q2. How often do you engage in physical activity or exercise?</p>
+        <label><input name="activity" value="Daily" type="radio" class="input-radio" /> Daily</label>
+        <label><input name="activity" value="3-5 times a week" type="radio" class="input-radio" /> 3-5 times a week</label>
+        <label><input name="activity" value="1-2 times a week" type="radio" class="input-radio" /> 1-2 times a week</label>
+        <label><input name="activity" value="Rarely" type="radio" class="input-radio" /> Rarely</label>
+        <label><input name="activity" value="Never" type="radio" class="input-radio" /> Never</label>
+      </div>
+
+      <div class="form-group">
+        <p>Q3. Do you have any chronic health conditions?</p>
+        <label><input name="conditions" value="Heart Disease" type="checkbox" class="input-checkbox" /> Heart Disease</label>
+        <label><input name="conditions" value="Diabetes" type="checkbox" class="input-checkbox" /> Diabetes</label>
+        <label><input name="conditions" value="Hypertension" type="checkbox" class="input-checkbox" /> Hypertension</label>
+        <label><input name="conditions" value="Asthma" type="checkbox" class="input-checkbox" /> Asthma</label>
+        <label><input name="conditions" value="Other" type="checkbox" class="input-checkbox" /> Other</label>
+      </div>
+
+      <div class="form-group">
+        <p>Q4. How would you rate your stress level?</p>
+        <label><input name="stress" value="Low" type="radio" class="input-radio" /> Low</label>
+        <label><input name="stress" value="Moderate" type="radio" class="input-radio" /> Moderate</label>
+        <label><input name="stress" value="High" type="radio" class="input-radio" /> High</label>
+        <label><input name="stress" value="Very High" type="radio" class="input-radio" /> Very High</label>
+        <label><input name="stress" value="None" type="radio" class="input-radio" /> None</label>
+      </div>
+
+      <div class="form-group">
+        <p>Through what channels did you know our company?
+          <span class="clue">(You may tick more than one option)</span>
+        </p>
+        <label><input name="channels" value="Instagram" type="checkbox" class="input-checkbox" /> Instagram</label>
+        <label><input name="channels" value="Facebook" type="checkbox" class="input-checkbox" /> Facebook</label>
+        <label><input name="channels" value="Website Advertising" type="checkbox" class="input-checkbox" /> Website Advertising</label>
+        <label><input name="channels" value="Others" type="checkbox" class="input-checkbox" /> Others</label>
+      </div>
+
+      <div class="form-group">
+        <p>Additional Comments or Concerns
+          <span class="clue">(Optional)</span>
+        </p>
+        <textarea name="comments" class="input-textarea" placeholder="Enter your comment here..."></textarea>
+      </div>
+
+      <div class="form-group">
+        <button type="submit" id="submit" class="submit-button">
+          Submit
+        </button>
+      </div>
+    </form>
+  </div>
+</body>
+</html>
