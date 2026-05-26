@@ -67,3 +67,9 @@ coverage.xml
 
 # Jupyter
 .ipynb_checkpoints
+
+# wrangler files
+.wrangler
+.dev.vars*
+!.dev.vars.example
+!.env.example
